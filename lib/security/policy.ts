@@ -1,0 +1,1 @@
+export const securityPolicy={clientSecrets:false,mcpRequiresApproval:true,privacyModeBlocksCloud:true,stripVerboseProdLogs:true,verifyWebhookSignatures:true};

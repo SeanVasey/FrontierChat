@@ -1,0 +1,2 @@
+export type EntityName='User'|'Workspace'|'Provider'|'Model'|'Conversation'|'Message'|'MessagePart'|'Attachment'|'ToolCall'|'MCPServer'|'MCPTool'|'UsageEvent'|'MediaJob'|'Shot'|'Sequence'|'RenderJob'|'PromptPreset'|'SystemProfile'|'RoutingProfile'|'EvaluationRun'|'AuditLog'|'ApiKeyVaultReference';
+export const dbReadinessNotes=['RLS on all user-owned tables','parameterized queries only','soft-delete plus export/wipe','encrypted API key vault references, not plaintext keys'] as const;
