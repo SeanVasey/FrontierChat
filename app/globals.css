@@ -1,0 +1,5 @@
+@import '../styles/tokens.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.glass{background:rgba(var(--panel),.72);backdrop-filter:blur(var(--blur));box-shadow:var(--shadow-glass);border:1px solid rgba(var(--hairline),.09)}.safe-bottom{padding-bottom:max(1rem,env(safe-area-inset-bottom))}.safe-top{padding-top:max(.75rem,env(safe-area-inset-top))}.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}.tap{transition:transform var(--fast) var(--spring),background var(--fast)}.tap:active{transform:scale(.97)}

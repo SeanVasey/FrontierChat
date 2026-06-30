@@ -1,0 +1,1 @@
+import {AppShell} from '@/components/chat/AppShell';import {UsageDashboard} from '@/components/usage/UsageDashboard';export default function Page(){return <AppShell><section className="flex-1 p-4 safe-top"><h1 className="mb-4 text-3xl font-bold">Usage</h1><UsageDashboard/></section></AppShell>}

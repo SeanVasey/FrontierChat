@@ -1,0 +1,1 @@
+import {AppShell} from '@/components/chat/AppShell';import {MediaStudio} from '@/components/media-studio/MediaStudio';export default function Page(){return <AppShell><section className="flex-1 p-4 safe-top"><h1 className="mb-4 text-3xl font-bold">Media Studio</h1><MediaStudio/></section></AppShell>}
